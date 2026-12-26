@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Edge.Host/Edge.Host.csproj" />
+    <Project Path="src/Edge.Modulos/Edge.Modulos.csproj" />
+    <Project Path="src/Edge.Simulador/Edge.Simulador.csproj" />
+    <Project Path="src/EdgeRapido/EdgeRapido.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Edge.Tests/Edge.Tests.csproj" />
+  </Folder>
+</Solution>

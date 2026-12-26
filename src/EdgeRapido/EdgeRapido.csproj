@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>EdgeRapido</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Edge.Simulador\Edge.Simulador.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Las lecciones leen los MISMOS manifiestos que se mandan a IoT Hub. -->
+    <None Include="..\..\despliegue\*.json" Link="despliegue\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

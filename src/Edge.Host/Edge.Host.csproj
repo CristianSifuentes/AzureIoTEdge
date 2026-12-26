@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- El contenedor que corre en el dispositivo: el mismo código de Edge.Modulos, conectado al edgeHub real. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- .NET 10 (LTS): una imagen de runtime con soporte largo, como IoT Edge 1.6 LTS. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Edge.Host</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- El SDK de dispositivos y módulos de IoT Hub. 1.43.0 es la estable; 2.0 sigue en release candidate. -->
+    <PackageReference Include="Microsoft.Azure.Devices.Client" Version="1.43.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Edge.Modulos\Edge.Modulos.csproj" />
+  </ItemGroup>
+
+</Project>

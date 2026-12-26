@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Un edgeHub y un edgeAgent en memoria, para aprender y probar sin dispositivo ni suscripción de Azure. -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Edge.Simulador</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Edge.Modulos\Edge.Modulos.csproj" />
+  </ItemGroup>
+
+</Project>
